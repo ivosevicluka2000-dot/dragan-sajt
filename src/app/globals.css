@@ -365,3 +365,27 @@ to{filter:blur();opacity:1;transform:none}
 @media (max-height: 500px) and (orientation: landscape) {
   .ct-site-header { padding-block: 12px; }
 }
+
+/* Founder profile: a calm editorial break between the promise and the work. */
+.ct-founder {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(40px, 8vw, 140px);
+  padding-block: 145px;
+  padding-inline: var(--ct-content-gutter);
+  background: #eee9dd;
+  color: #0c0b0a;
+}
+.ct-founder-image-wrap { position: relative; min-height: min(68vw, 680px); overflow: hidden; }
+.ct-founder-image-wrap img { object-fit: cover; object-position: center 16%; filter: saturate(.9) contrast(1.03); }
+.ct-founder-copy { max-width: 650px; }
+.ct-founder-copy .ct-eyebrow { color: #b8894d; }
+.ct-founder h2 { margin: 0; font-family: var(--ct-serif); font-size: clamp(48px, 6vw, 96px); font-weight: 500; line-height: .92; letter-spacing: -.06em; }
+.ct-founder-copy > p:not(.ct-eyebrow):not(.ct-founder-signature) { max-width: 560px; margin: 32px 0 0; font-size: 16px; line-height: 1.7; opacity: .78; }
+.ct-founder-signature { margin: 48px 0 0; color: #7c5a31; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+@media (max-width: 800px) {
+  .ct-founder { display: block; padding-block: 105px 115px; }
+  .ct-founder-image-wrap { min-height: 118vw; margin-bottom: 56px; }
+  .ct-founder h2 { font-size: 15vw; }
+}

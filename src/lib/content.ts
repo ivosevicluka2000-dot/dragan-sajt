@@ -16,6 +16,7 @@ export type Content = {
   factsLabel: string;
   facts: { title: string; detail: string }[];
   statement: { kicker: string; title: string[]; body: string };
+  founder: { kicker: string; title: string; body: string; signature: string; imageAlt: string };
   gallery: { kicker: string; title: string; label: string; captions: string[] };
   services: { kicker: string; title: string; items: { title: string; detail: string }[] };
   process: { kicker: string; title: string; body: string; steps: { title: string; body: string }[] };
@@ -45,6 +46,7 @@ export const content: Record<Locale, Content> = {
     factsLabel: "Ključne informacije",
     facts: [{ title: "Jasan plan", detail: "prioriteti i sledeći koraci" }, { title: "Jedan tim", detail: "bez prebacivanja odgovornosti" }, { title: "Redovan pregled", detail: "napredak koji može da se prati" }],
     statement: { kicker: "Kome pomažemo", title: ["Od poslovnog problema", "do primenljivog rešenja."], body: "Pomažemo vlasnicima i timovima da definišu prioritete, podele odgovornosti i pretvore važne odluke u plan koji može odmah da se sprovede." },
+    founder: { kicker: "Osnivač DJC Projects", title: "Stručnost koja počinje razgovorom.", body: "Dragan je osnivač DJC Projects. Svoje iskustvo u tehničkom projektovanju i vođenju građevinskih projekata pretvara u jasan savet, pouzdanu koordinaciju i rešenja koja mogu da se sprovedu.", signature: "Dragan · Osnivač i direktor", imageAlt: "Dragan, osnivač i direktor DJC Projects" },
     gallery: { kicker: "Rad izbliza", title: "Razgovori, odluke i planovi u praksi.", label: "Konsultantska firma — galerija", captions: ["Uvodni razgovor", "Radionica sa timom", "Postavljanje prioriteta", "Pregled podataka", "Rad na planu", "Prostor za radionice"] },
     services: { kicker: "Od odluke do rezultata", title: "Od pitanja do odluke.", items: [
       { title: "Strategija rasta", detail: "pozicioniranje · tržište · ponuda" },
@@ -84,6 +86,7 @@ export const content: Record<Locale, Content> = {
     factsLabel: "At a glance",
     facts: [{ title: "A clear plan", detail: "priorities and next steps" }, { title: "One team", detail: "shared ownership, no passing the buck" }, { title: "Regular reviews", detail: "progress you can track" }],
     statement: { kicker: "Who we help", title: ["From business challenges", "to practical solutions."], body: "We help owners and teams define priorities, assign responsibilities and turn important decisions into a plan they can put into action right away." },
+    founder: { kicker: "Founder of DJC Projects", title: "Expertise begins with a conversation.", body: "Dragan is the founder of DJC Projects. He brings his experience in technical design and construction project leadership to every engagement, turning complex requirements into clear advice and practical solutions.", signature: "Dragan · Founder and director", imageAlt: "Dragan, founder and director of DJC Projects" },
     gallery: { kicker: "Our work, up close", title: "Conversations, decisions and plans in practice.", label: "Consulting gallery", captions: ["Introductory conversation", "Team workshop", "Setting priorities", "Reviewing data", "Developing the plan", "Workshop space"] },
     services: { kicker: "From decisions to results", title: "From questions to decisions.", items: [
       { title: "Growth strategy", detail: "positioning · market · offering" },
@@ -123,6 +126,7 @@ export const content: Record<Locale, Content> = {
     factsLabel: "Auf einen Blick",
     facts: [{ title: "Ein klarer Plan", detail: "Prioritäten und nächste Schritte" }, { title: "Ein Team", detail: "Verantwortung gemeinsam tragen" }, { title: "Regelmäßiger Austausch", detail: "Fortschritte, die sich verfolgen lassen" }],
     statement: { kicker: "Wen wir unterstützen", title: ["Von der Herausforderung", "zur praktikablen Lösung."], body: "Wir helfen Inhabern und Teams, Prioritäten zu setzen, Zuständigkeiten zu klären und wichtige Entscheidungen in einen sofort umsetzbaren Plan zu überführen." },
+    founder: { kicker: "Gründer von DJC Projects", title: "Kompetenz beginnt mit einem Gespräch.", body: "Dragan ist der Gründer von DJC Projects. Seine Erfahrung in der technischen Planung und der Leitung von Bauprojekten bringt er in jedes Projekt ein und macht komplexe Anforderungen zu klarer Beratung und praktikablen Lösungen.", signature: "Dragan · Gründer und Geschäftsführer", imageAlt: "Dragan, Gründer und Geschäftsführer von DJC Projects" },
     gallery: { kicker: "Einblicke in unsere Arbeit", title: "Gespräche, Entscheidungen und Pläne in der Praxis.", label: "Einblicke in die Unternehmensberatung", captions: ["Erstgespräch", "Teamworkshop", "Prioritäten setzen", "Datenanalyse", "Planung im Team", "Raum für Workshops"] },
     services: { kicker: "Von Entscheidungen zu Ergebnissen", title: "Von Fragen zu Entscheidungen.", items: [
       { title: "Wachstumsstrategie", detail: "Positionierung · Markt · Angebot" },

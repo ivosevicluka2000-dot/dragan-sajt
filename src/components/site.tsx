@@ -1,4 +1,5 @@
 import { content, contact, type Locale } from "@/lib/content";
+import Image from "next/image";
 import { Hero } from "./hero";
 import { BrandLogo } from "./brand-logo";
 
@@ -23,6 +24,17 @@ export function Site({ locale }: { locale: Locale }) {
       <p className="ct-eyebrow">{t.statement.kicker}</p>
       <h2>{t.statement.title.map((line) => <span key={line}>{line}</span>)}</h2>
       <p className="ct-statement-body">{t.statement.body}</p>
+    </section>
+    <section className="ct-founder" id="osnivac">
+      <div className="ct-founder-image-wrap">
+        <Image src="/founder/dragan.jpg" alt={t.founder.imageAlt} fill sizes="(max-width: 800px) 100vw, 42vw" priority />
+      </div>
+      <div className="ct-founder-copy">
+        <p className="ct-eyebrow">{t.founder.kicker}</p>
+        <h2>{t.founder.title}</h2>
+        <p>{t.founder.body}</p>
+        <p className="ct-founder-signature">{t.founder.signature}</p>
+      </div>
     </section>
     <section className="ct-gallery-lead">
       <header><p className="ct-eyebrow">{t.gallery.kicker}</p><h2>{t.gallery.title}</h2></header>
