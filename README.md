@@ -30,7 +30,7 @@ All copy, navigation labels and metadata are in `src/lib/content.ts`. Language l
 - `public/template-images`: original editorial gallery.
 - `public/fonts`: locally served original fonts; no external font service required.
 
-The contact form submits the visitor’s name, email address and message to FormSubmit for delivery to `dd@djc-projects.com`. The mailbox owner must confirm the activation email after the first submission. The public email link also supports direct contact. Update the recipient in `src/lib/content.ts` and confirm activation again if the address changes.
+The contact button opens the visitor’s default email application with `dd@djc-projects.com` prefilled as the recipient. Update the address in `src/lib/content.ts`.
 
 The previous DJC site is archived at `output/backup/djc-projects-before-axiom.zip` and is no longer served.
 

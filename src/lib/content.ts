@@ -25,7 +25,7 @@ export type Content = {
   feature: { kicker: string; title: string; body: string; points: string[] };
   quote: { text: string; by: string };
   faq: { kicker: string; title: string; items: { question: string; answer: string }[] };
-  contact: { location: string; title: string; address: string; form: { name: string; email: string; message: string; submit: string } };
+  contact: { location: string; title: string; address: string };
   footer: string;
 };
 
@@ -69,7 +69,7 @@ export const content: Record<Locale, Content> = {
       { question: "Da li dobijamo pisani plan?", answer: "Da. Zaključci, prioriteti, odgovornosti i sledeći koraci ostaju dokumentovani." },
       { question: "Kako počinjemo?", answer: "Uvodnim razgovorom u kome proveravamo cilj, kontekst i da li smo pravi partner za problem koji rešavate." },
     ] },
-    contact: { location: "Novi Sad · Strategija", title: "Razgovarajmo o sledećem potezu.", address: "Železnička 20, 21.000 Novi Sad", form: { name: "Ime i prezime", email: "Imejl adresa", message: "Poruka", submit: "Pošalji upit" } },
+    contact: { location: "Novi Sad · Strategija", title: "Razgovarajmo o sledećem potezu.", address: "Železnička 20, 21.000 Novi Sad" },
     footer: "Poslovno savetovanje",
   },
   "sr-cyrl": {
@@ -109,7 +109,7 @@ export const content: Record<Locale, Content> = {
       { question: "Да ли добијамо писани план?", answer: "Да. Закључци, приоритети, одговорности и следећи кораци остају документовани." },
       { question: "Како почињемо?", answer: "Уводним разговором у коме проверавамо циљ, контекст и да ли смо прави партнер за проблем који решавате." },
     ] },
-    contact: { location: "Нови Сад · Стратегија", title: "Разговарајмо о следећем потезу.", address: "Железничка 20, 21.000 Нови Сад", form: { name: "Име и презиме", email: "Имејл адреса", message: "Порука", submit: "Пошаљи упит" } },
+    contact: { location: "Нови Сад · Стратегија", title: "Разговарајмо о следећем потезу.", address: "Железничка 20, 21.000 Нови Сад" },
     footer: "Пословно саветовање",
   },
   en: {
@@ -149,7 +149,7 @@ export const content: Record<Locale, Content> = {
       { question: "Will we receive a written plan?", answer: "Yes. Findings, priorities, responsibilities and next steps are all documented." },
       { question: "How do we get started?", answer: "With an introductory conversation to understand your goal and context, and establish whether we are the right partner for your challenge." },
     ] },
-    contact: { location: "Novi Sad · Strategy", title: "Let’s talk about your next move.", address: "Železnička 20, 21.000 Novi Sad", form: { name: "Full name", email: "Email address", message: "Message", submit: "Send inquiry" } },
+    contact: { location: "Novi Sad · Strategy", title: "Let’s talk about your next move.", address: "Železnička 20, 21.000 Novi Sad" },
     footer: "Business consulting",
   },
   de: {
@@ -189,7 +189,7 @@ export const content: Record<Locale, Content> = {
       { question: "Erhalten wir einen schriftlichen Plan?", answer: "Ja. Erkenntnisse, Prioritäten, Zuständigkeiten und nächste Schritte werden dokumentiert." },
       { question: "Wie starten wir?", answer: "Mit einem Erstgespräch, in dem wir Ihr Ziel und die Ausgangslage klären und gemeinsam prüfen, ob wir der passende Partner für Ihre Herausforderung sind." },
     ] },
-    contact: { location: "Novi Sad · Strategie", title: "Sprechen wir über Ihren nächsten Schritt.", address: "Železnička 20, 21.000 Novi Sad", form: { name: "Vor- und Nachname", email: "E-Mail-Adresse", message: "Nachricht", submit: "Anfrage senden" } },
+    contact: { location: "Novi Sad · Strategie", title: "Sprechen wir über Ihren nächsten Schritt.", address: "Železnička 20, 21.000 Novi Sad" },
     footer: "Unternehmensberatung",
   },
 };

@@ -162,36 +162,7 @@ to{filter:blur();opacity:1;transform:none}
 .ct-contact{background:var(--ct-fg);color:var(--ct-bg);padding:140px 7vw 85px}
 .ct-contact .ct-eyebrow{color:var(--ct-accent)}
 .ct-contact h2{max-width:1100px}
-.ct-contact-form {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  max-width: 760px;
-  margin-top: 64px;
-}
-.ct-contact-form label { display: grid; gap: 8px; font-size: 15px; }
-.ct-contact-message { grid-column: 1 / -1; }
-.ct-contact-form input:not([type="hidden"]):not([hidden]), .ct-contact-form textarea {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #8d8275;
-  border-radius: 0;
-  background: #f9f6ef;
-  color: var(--ct-bg);
-  font: inherit;
-  font-size: 16px;
-}
-.ct-contact-form textarea { resize: vertical; }
-.ct-contact-form button {
-  grid-column: 1 / -1;
-  justify-self: start;
-  padding: 12px 24px;
-  border: 1px solid var(--ct-bg);
-  background: var(--ct-bg);
-  color: var(--ct-fg);
-  cursor: pointer;
-}
-.ct-contact-form button:hover { background: #332b22; }
+.ct-primary-action{border-bottom:1px solid var(--ct-bg);border-top:1px solid var(--ct-bg);font-family:var(--ct-serif);justify-content:space-between;align-items:center;margin-top:95px;padding:28px 0;font-size:clamp(32px,4.2vw,62px);font-weight:500;display:flex}
 .ct-contact-meta{justify-content:space-between;gap:30px;margin-top:55px;display:flex}
 .ct-contact-meta p{letter-spacing:.11em;text-transform:uppercase;margin:0;font-size:10px}
 .ct-footer{background:var(--ct-fg);border-top:1px solid color-mix(in srgb,var(--ct-bg)20%,transparent);color:var(--ct-bg);letter-spacing:.12em;text-transform:uppercase;justify-content:space-between;align-items:center;padding:30px 7vw;font-size:9px;display:flex}
@@ -272,7 +243,7 @@ to{filter:blur();opacity:1;transform:none}
 .ct-faq details>p{margin-right:24px}
 .ct-contact{padding:100px 20px 65px}
 .ct-contact h2{font-size:17vw}
-.ct-contact-form{grid-template-columns:1fr;margin-top:42px}
+.ct-primary-action{margin-top:70px}
 .ct-contact-meta{flex-direction:column;align-items:flex-start}
 .ct-footer{flex-direction:column;align-items:flex-start;gap:16px;padding:35px 20px}
 }

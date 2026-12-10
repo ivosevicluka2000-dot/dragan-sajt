@@ -70,23 +70,7 @@ export function Site({ locale }: { locale: Locale }) {
     </section>
     <section className="ct-contact" id="kontakt">
       <p className="ct-eyebrow">{t.contact.location}</p><h2>{t.contact.title}</h2>
-      <form className="ct-contact-form" action={`https://formsubmit.co/${contact.email}`} method="post">
-        <input type="hidden" name="_subject" value="DJC Projects — novi upit sa sajta" />
-        <input type="text" name="_honey" tabIndex={-1} autoComplete="off" hidden />
-        <label>
-          {t.contact.form.name}
-          <input name="name" autoComplete="name" maxLength={120} required />
-        </label>
-        <label>
-          {t.contact.form.email}
-          <input type="email" name="email" autoComplete="email" maxLength={254} required />
-        </label>
-        <label className="ct-contact-message">
-          {t.contact.form.message}
-          <textarea name="message" rows={5} maxLength={4000} required />
-        </label>
-        <button type="submit">{t.contact.form.submit}</button>
-      </form>
+      <a className="ct-primary-action" href={`mailto:${contact.email}`}><span>{t.action}</span><span aria-hidden="true">↗</span></a>
       <div className="ct-contact-meta"><p>{t.contact.address}</p><p><a href={`mailto:${contact.email}`}>{contact.email}</a></p><p><a href={`tel:${contact.phoneHref}`}>{contact.phone}</a></p></div>
     </section>
     <footer className="ct-footer"><BrandLogo placement="footer" /><p>{t.footer}</p><a href="#top">{t.nav.top} ↑</a></footer>
