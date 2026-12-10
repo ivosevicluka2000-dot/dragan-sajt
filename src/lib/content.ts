@@ -1,7 +1,7 @@
 export const locales = ["sr", "sr-cyrl", "en", "de"] as const;
 export type Locale = (typeof locales)[number];
 export const localeLanguages = { sr: "sr-Latn", "sr-cyrl": "sr-Cyrl", en: "en", de: "de" } as const;
-export const localeLabels: Record<Locale, string> = { sr: "Latinica", "sr-cyrl": "Ћирилица", en: "EN", de: "DE" };
+export const localeLabels: Record<Locale, string> = { sr: "SR", "sr-cyrl": "СР", en: "EN", de: "DE" };
 export const localeNames: Record<Locale, string> = { sr: "Srpski (latinica)", "sr-cyrl": "Српски (ћирилица)", en: "English", de: "Deutsch" };
 export const localePath = (locale: Locale) => locale === "sr" ? "/" : `/${locale}`;
 export function resolveLocale(segments?: string[]): Locale | null {
