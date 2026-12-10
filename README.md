@@ -13,10 +13,10 @@ Open http://127.0.0.1:3000. Production: `npm run build` followed by `npm start`.
 
 ## Languages
 
-- `/` — Serbian (default)
+- `/` — Serbian, Latin script (default)
+- `/sr-cyrl` — Serbian, Cyrillic script
 - `/en` — English
 - `/de` — German
-- `/sr` permanently redirects to `/`
 
 All copy, navigation labels and metadata are in `src/lib/content.ts`. Language links preserve the current section anchor. Each page renders its language on the server and declares its HTML language, canonical URL and alternate languages.
 
@@ -30,7 +30,7 @@ All copy, navigation labels and metadata are in `src/lib/content.ts`. Language l
 - `public/template-images`: original editorial gallery.
 - `public/fonts`: locally served original fonts; no external font service required.
 
-The contact address, email and phone are those from the supplied Axiom site. The contact button opens the visitor’s email application; it does not submit an appointment or send email automatically. Update contact details in `src/lib/content.ts` before publishing if needed.
+The contact form submits the visitor’s name, email address and message to FormSubmit for delivery to `dd@djc-projects.com`. The mailbox owner must confirm the activation email after the first submission. The public email link also supports direct contact. Update the recipient in `src/lib/content.ts` and confirm activation again if the address changes.
 
 The previous DJC site is archived at `output/backup/djc-projects-before-axiom.zip` and is no longer served.
 

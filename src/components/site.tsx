@@ -3,11 +3,19 @@ import Image from "next/image";
 import { Hero } from "./hero";
 import { BrandLogo } from "./brand-logo";
 
-const positions = ["0% 0%", "50% 0%", "100% 0%", "0% 100%", "50% 100%", "100% 100%"];
+const galleryImages = [
+  "pregled-planova",
+  "koordinacija-tima",
+  "izgradnja",
+  "tehnicki-crtezi",
+  "oplata-i-armatura",
+  "betonski-enterijer",
+] as const;
 const number = (index: number) => String(index + 1).padStart(2, "0");
 
 function GalleryImage({ caption, index }: { caption: string; index: number }) {
-  return <figure aria-label={caption} style={{ backgroundImage: "url(/template-images/consulting-editorial.webp)", backgroundPosition: positions[index] }}>
+  return <figure>
+    <Image className="ct-gallery-image" src={`/construction/${galleryImages[index]}.webp`} alt="" fill sizes={index < 2 ? "(max-width: 800px) 100vw, 43vw" : "(max-width: 800px) 50vw, 22vw"} />
     <figcaption><span>{number(index)}</span>{caption}</figcaption>
   </figure>;
 }
@@ -27,7 +35,7 @@ export function Site({ locale }: { locale: Locale }) {
     </section>
     <section className="ct-founder" id="osnivac">
       <div className="ct-founder-image-wrap">
-        <Image src="/founder/dragan.jpg" alt={t.founder.imageAlt} fill sizes="(max-width: 800px) 100vw, 42vw" priority />
+        <Image src="/founder/dragan.jpg" alt={t.founder.imageAlt} fill sizes="(max-width: 800px) 100vw, 42vw" />
       </div>
       <div className="ct-founder-copy">
         <p className="ct-eyebrow">{t.founder.kicker}</p>
@@ -62,9 +70,25 @@ export function Site({ locale }: { locale: Locale }) {
     </section>
     <section className="ct-contact" id="kontakt">
       <p className="ct-eyebrow">{t.contact.location}</p><h2>{t.contact.title}</h2>
-      <a className="ct-primary-action" href={`mailto:${contact.email}`}><span>{t.action}</span><span aria-hidden="true">↗</span></a>
+      <form className="ct-contact-form" action={`https://formsubmit.co/${contact.email}`} method="post">
+        <input type="hidden" name="_subject" value="DJC Projects — novi upit sa sajta" />
+        <input type="text" name="_honey" tabIndex={-1} autoComplete="off" hidden />
+        <label>
+          {t.contact.form.name}
+          <input name="name" autoComplete="name" maxLength={120} required />
+        </label>
+        <label>
+          {t.contact.form.email}
+          <input type="email" name="email" autoComplete="email" maxLength={254} required />
+        </label>
+        <label className="ct-contact-message">
+          {t.contact.form.message}
+          <textarea name="message" rows={5} maxLength={4000} required />
+        </label>
+        <button type="submit">{t.contact.form.submit}</button>
+      </form>
       <div className="ct-contact-meta"><p>{t.contact.address}</p><p><a href={`mailto:${contact.email}`}>{contact.email}</a></p><p><a href={`tel:${contact.phoneHref}`}>{contact.phone}</a></p></div>
     </section>
-    <footer className="ct-footer"><BrandLogo /><p>{t.footer}</p><a href="#top">{t.nav.top} ↑</a></footer>
+    <footer className="ct-footer"><BrandLogo placement="footer" /><p>{t.footer}</p><a href="#top">{t.nav.top} ↑</a></footer>
   </main>;
 }
